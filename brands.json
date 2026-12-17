@@ -1,17 +1,17 @@
 [
   {
-    "id": "wazzup",
-    "title": "Wazzup",
     "description": "Рекламный ролик в жанре псевдодокументального кино. В основе проекта — сценарий клиента, который мы доработали, дополнив собственными режиссёрскими решениями и визуальными приёмами.\n\nГлавной задачей было создать ощущение настоящей документальной съёмки, сохранив естественность персонажей, живые эмоции и характерную работу камеры. Весь ролик создан с помощью нейросетей и 3D-графики.",
-    "preview": "https://neyropenuc.github.io/nmedia-brands/wazzup/cover-4020993ad851e132.webp",
-    "preview_vid": "https://neyropenuc.github.io/nmedia-brands/wazzup/bg-5a89a8d2037ae77b.mp4",
-    "videos": [
-      "https://neyropenuc.github.io/nmedia-brands/wazzup/video-23ffa90be7958e05.mp4"
-    ],
+    "id": "wazzup",
     "images": [
       "https://neyropenuc.github.io/nmedia-brands/wazzup/photo-da9da7752f94fd45.webp",
-      "https://neyropenuc.github.io/nmedia-brands/wazzup/photo-b6e72c70bdf2511f.webp",
-      "https://neyropenuc.github.io/nmedia-brands/wazzup/photo-ace00badb10bd7db.webp"
+      "https://neyropenuc.github.io/nmedia-brands/wazzup/photo-ace00badb10bd7db.webp",
+      "https://neyropenuc.github.io/nmedia-brands/wazzup/photo-b6e72c70bdf2511f.webp"
+    ],
+    "preview": "https://neyropenuc.github.io/nmedia-brands/wazzup/cover-4020993ad851e132.webp",
+    "preview_vid": "https://neyropenuc.github.io/nmedia-brands/wazzup/bg-5a89a8d2037ae77b.mp4",
+    "title": "Wazzup",
+    "videos": [
+      "https://neyropenuc.github.io/nmedia-brands/wazzup/video-23ffa90be7958e05.mp4"
     ]
   },
   {
